@@ -1,0 +1,7 @@
+{
+  "selected_model": "XGBoost",
+  "seed": 42,
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "tmdb_attempted_rows": 203
+}
