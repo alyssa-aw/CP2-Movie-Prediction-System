@@ -113,7 +113,7 @@ def poster_url(title, year, api_key):
 def show_movie(movie):
     title, year = str(movie['Release Group']), int(movie['Year'])
     try:
-        key = st.secrets.get('TMDB_API_KEY', '')
+        key = st.secrets.get('TMDB_API_KEY', 'c5ae3394985dd525de4e33bcda2d541b')
     except Exception:
         key = ''
     poster = poster_url(title, year, key)
